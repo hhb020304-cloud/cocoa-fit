@@ -1,0 +1,14 @@
+{
+  "name": "练练营地 · COCOA FIT",
+  "short_name": "COCOA FIT",
+  "description": "私人像素风健身打卡与身体档案",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eee7dc",
+  "theme_color": "#785b46",
+  "icons": [
+    {"src": "assets/app-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "assets/app-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
