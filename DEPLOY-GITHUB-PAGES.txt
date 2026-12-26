@@ -1,9 +1,10 @@
-COCOA FIT v0.3 GitHub Pages 部署
-
+COCOA FIT v0.4 更新步骤
 1. 解压 ZIP。
-2. 上传 index.html、sw.js、manifest.webmanifest、.nojekyll 和 assets 文件夹到仓库根目录，覆盖旧版。
-3. Commit changes。
-4. GitHub 仓库 Settings > Pages：Deploy from a branch；Branch=main；Folder=/(root)。
-5. iPhone Safari 打开原 GitHub Pages 地址。
+2. 将 index.html、sw.js、manifest.webmanifest、.nojekyll、assets/ 上传到原 GitHub 仓库根目录。
+3. Commit changes 到 main。
+4. 等待 Actions 中 Pages 部署成功。
+5. Safari 重新打开原网址。不要清除网站数据。
 
-请勿将个人身体数据 JSON 或完整备份文件上传到公开仓库。
+截图识别：身体档案 > 选择照片或截图 > 免费识别截图中的身体数据 > 检查并修改数字 > 确认保存。再点击“保存这张体测报告”归档原图。
+
+OCR 免费，在浏览器内处理图片，不上传图像；首次会联网下载 Tesseract.js 和 chi_sim 中文模型。识别结果必须人工核对。
