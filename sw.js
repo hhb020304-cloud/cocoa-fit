@@ -1,4 +1,4 @@
-const CACHE = 'cocoa-fit-v01-shell';
+const CACHE = 'cocoa-fit-v03';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './assets/player-idle.gif', './assets/app-icon-192.png', './assets/app-icon-512.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(ASSETS)));

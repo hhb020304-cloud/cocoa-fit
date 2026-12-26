@@ -1,49 +1,9 @@
-COCOA FIT · GitHub Pages 部署说明
+COCOA FIT v0.3 GitHub Pages 部署
 
-一、先解压
-1. 在电脑上下载 cocoa-fit-github-pages.zip。
-2. 解压后打开文件夹，你应该直接看到：
-   index.html
-   manifest.webmanifest
-   sw.js
-   assets/（文件夹）
-   README.md
-   GITHUB-PAGES-部署说明.txt
-3. 上传时要上传这些文件和 assets 文件夹本身，不要只上传 ZIP，也不要把外层文件夹再套一层。
+1. 解压 ZIP。
+2. 上传 index.html、sw.js、manifest.webmanifest、.nojekyll 和 assets 文件夹到仓库根目录，覆盖旧版。
+3. Commit changes。
+4. GitHub 仓库 Settings > Pages：Deploy from a branch；Branch=main；Folder=/(root)。
+5. iPhone Safari 打开原 GitHub Pages 地址。
 
-二、上传到 GitHub
-1. 登录 https://github.com ，创建一个新仓库，例如：cocoa-fit。
-2. GitHub Free 用户要使用 Pages，仓库通常需要设为 Public。
-3. 进入仓库主页，点 Add file → Upload files。
-4. 把解压后看到的所有文件和 assets 文件夹拖进去。
-5. 在页面底部点 Commit changes，提交到 main 分支。
-
-三、开启 GitHub Pages
-1. 打开仓库 Settings → Pages。
-2. 在 Build and deployment 下：
-   Source 选择 Deploy from a branch。
-   Branch 选择 main。
-   Folder 选择 /(root)。
-3. 点击 Save。
-4. 等待 GitHub Pages 部署完成。完成后在 Settings → Pages 页面会显示网址。
-
-四、网址格式
-普通项目仓库：
-https://你的GitHub用户名.github.io/仓库名/
-例如仓库名是 cocoa-fit，则末尾是 /cocoa-fit/。
-
-如果仓库名正好是：你的GitHub用户名.github.io
-那么网址是：
-https://你的GitHub用户名.github.io/
-
-五、在 iPhone 上使用
-1. 用 iPhone 的 Safari 打开 GitHub Pages 网址。
-2. 点 Safari 的分享按钮。
-3. 选择“添加到主屏幕”。
-4. 如出现“作为 Web App 打开”，可以打开，再点“添加”。
-
-重要说明
-- GitHub Pages 发布出来的网站是公开可访问的；不要把它当作密码保护的网站。
-- 当前版本把训练记录保存在当前浏览器的 localStorage。手机和电脑之间不会自动同步；清理 Safari 网站数据可能导致记录丢失。请定期在网站内导出 JSON 备份。
-- 页面可通过 iPhone Safari 打开，但当前语音识别依赖 Web Speech API，iOS Safari / 主屏幕 Web App 的支持存在差异，不能保证语音按钮在所有 iPhone 上稳定工作。可先用手动输入；也可用 iOS 键盘自带听写。若要可靠的“录音后 AI 转文字”，需要后续接入语音转写服务和后端接口。
-- 体测截图自动识别、云端账号登录和手机电脑同步尚未接入。
+请勿将个人身体数据 JSON 或完整备份文件上传到公开仓库。
