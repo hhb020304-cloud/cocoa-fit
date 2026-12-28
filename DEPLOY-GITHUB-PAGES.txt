@@ -1,10 +1,12 @@
-COCOA FIT v0.4 更新步骤
-1. 解压 ZIP。
-2. 将 index.html、sw.js、manifest.webmanifest、.nojekyll、assets/ 上传到原 GitHub 仓库根目录。
-3. Commit changes 到 main。
-4. 等待 Actions 中 Pages 部署成功。
-5. Safari 重新打开原网址。不要清除网站数据。
+COCOA FIT v0.6 更新步骤
 
-截图识别：身体档案 > 选择照片或截图 > 免费识别截图中的身体数据 > 检查并修改数字 > 确认保存。再点击“保存这张体测报告”归档原图。
+1. 先在旧网站「我的」页面导出完整 JSON 备份。
+2. 解压 v0.6 ZIP。注意：index.html、sw.js、manifest.webmanifest、.nojekyll 和 assets/ 必须直接位于 GitHub 仓库根目录，不要把整个 cocoa-fit 文件夹再套一层上传。
+3. 覆盖上传 index.html、sw.js、README.md、manifest.webmanifest、.nojekyll 和 assets/。
+4. Commit changes 到 main，等待 GitHub Pages 部署成功。
+5. 重新打开网站。新版 Service Worker 使用 cocoa-fit-v06，并对 HTML 采用网络优先，通常会自动替换旧缓存。
+6. 如果仍显示旧版：先完全关闭该网站所有标签页，再重新打开；仍无效时，在浏览器网站设置中清除该站点缓存/Service Worker 后重新加载。不要清除网站数据或 localStorage，以免误删训练记录。
 
-OCR 免费，在浏览器内处理图片，不上传图像；首次会联网下载 Tesseract.js 和 chi_sim 中文模型。识别结果必须人工核对。
+语音打卡：计划页中默认关闭「自动结束」，点击「开始语音打卡」后持续识别，完整说完后点「结束录音并整理」。打开「自动结束」后，静音约5秒会结束。识别结果需要确认后保存。语音识别依赖浏览器原生 Web Speech API；请使用 HTTPS、允许麦克风权限。不同浏览器支持程度不同，iPhone 上如识别不稳定，优先尝试最新版 Safari 或使用文字输入。
+
+本地数据仍保存在当前浏览器，不会因正常覆盖更新而主动清空。更新前请先导出备份。
